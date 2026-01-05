@@ -1,0 +1,36 @@
+{
+  "experiment": {
+    "name": "gaussian_colored_baseline",
+    "seed": 42
+  },
+  "data": {
+    "fs": 1024,
+    "duration": 2.0,
+    "n_samples": 200
+  },
+  "signal": {
+    "type": "gaussian",
+    "sigma_range": [
+      0.02,
+      0.05
+    ]
+  },
+  "snr": {
+    "values": [
+      2,
+      5,
+      10
+    ]
+  },
+  "noise": {
+    "type": "colored",
+    "alpha": 1.0
+  },
+  "detector": {
+    "type": "matched_filter",
+    "threshold_sigma": 5.0
+  },
+  "evaluation": {
+    "tolerance": 0.05
+  }
+}
